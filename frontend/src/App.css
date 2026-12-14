@@ -1,0 +1,213 @@
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+main {
+  width: 100%;
+}
+
+header {
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1.2px;
+  margin: 12px 0;
+  color: #0f172a;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 24px 0 16px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 16px;
+  margin-top: 8px;
+  margin-bottom: 28px;
+}
+
+input {
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.patient-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.patient-form input[type="text"] {
+  flex: 2;
+  min-width: 180px;
+}
+
+.patient-form input[type="number"] {
+  flex: 1;
+  min-width: 100px;
+}
+
+.search-input {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 14px 16px;
+}
+
+.patient-list {
+  display: grid;
+  gap: 12px;
+}
+
+.patient-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.patient-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.patient-card h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.patient-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.patient-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.edit-button:hover {
+  background: #dbeafe;
+}
+
+.delete-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.delete-button:hover {
+  background: #fee2e2;
+}
+
+.error-message {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+footer {
+  padding: 24px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 24px 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .patient-form {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .patient-form input {
+    width: 100%;
+  }
+
+  .patient-card {
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .patient-actions {
+    width: 100%;
+  }
+
+  .patient-actions button {
+    flex: 1;
+  }
+}

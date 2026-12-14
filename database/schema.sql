@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS patient_records;
+
+USE patient_records;
+
+CREATE TABLE IF NOT EXISTS patients (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    CHECK (age BETWEEN 0 AND 130)
+);
